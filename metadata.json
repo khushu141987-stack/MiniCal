@@ -1,0 +1,6 @@
+{
+  "name": "ZooCalc",
+  "description": "A playful kids calculator and math adventure with tappable animals, juicy fruits, cheerful sounds, and collectible stickers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
